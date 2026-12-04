@@ -2,9 +2,9 @@
 
 통화 중에 음악을 들려주거나 게임 소리를 공유하고 싶을 때, Audion에서 들려줄 창을 고르세요. 그 창의 소리와 내 목소리가 하나의 마이크 입력으로 상대에게 전달됩니다. 화면을 보여줄 필요가 없고, 마이크를 선택할 수 있는 통화 앱이나 녹음 프로그램에서 쓸 수 있습니다.
 
-**Audion 1.0.0 · Windows 64비트**
+**Audion 1.0.2 · Windows 64비트**
 
-기존 1.0.0 사용자는 아래에서 설치 파일을 다시 내려받아 설치해 주세요. 포터블 사용자는 새 ZIP으로 교체해 주세요.
+1.0.1 설치판은 Audion에서 업데이트를 내려받은 뒤 **지금 적용**을 누르면 새 버전으로 다시 시작합니다. 포터블 사용자는 새 ZIP으로 교체해 주세요.
 
 [설치 파일 다운로드](https://github.com/stack1245/Audion/releases/latest/download/Audion-Setup.exe) · [포터블 ZIP 다운로드](https://github.com/stack1245/Audion/releases/latest/download/Audion-Portable.zip)
 
